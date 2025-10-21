@@ -27,10 +27,9 @@ is a footstool to use Certificate prio to READ|WRITE|DELETE the log file.
 
 
 ## Authors
-- [Billy Louis](): Golang code to pass log statement vilolations, a stepping tool used for the camera_sdeadmin_status repo.
+- [Billy Louis](): Golang code to pass log statement vilolations, a stepping tool used for other repo with log messages issues replacing "log.print" with "slog".
 
 ## Badges
-Hardware Team: [Sands.com](https://sands.com/)
+Hardware Team: [NSAL.com](https://NSAL.com/)
 
-[![SANDS License](https://img.shields.io/badge/License-SANDS-purple.svg)](https://choosealicense.com/licenses/sands/)
-
+[![NSA License](https://img.shields.io/badge/License-NSAL-green.svg)](https://choosealicense.com/licenses/nsal/)
